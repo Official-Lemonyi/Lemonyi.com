@@ -2,8 +2,76 @@
 <html>
   <head>
     <title>Products - Lemonyi</title>
+     <style>
+    @font-face {
+      font-family: "Gantari";
+      src: url("Fonts/Gantari-Regular.ttf") format("truetype");
+      font-weight: 400;
+    }
+
+    body {
+      font-family: "Gantari", sans-serif;
+    }
+       .empty-products {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-animation {
+  width: 180px;
+  height: 203px;
+  background-image: url("sprite%20sheets/boxWithMagnifyingGlassAnimated.png");
+  background-repeat: no-repeat;
+  background-size: 1056px 944px;
+  animation: emptyMotion 1.6s steps(1, end) infinite alternate;
+}
+
+.empty-products h2 {
+  color: #424242;
+  font-size: 24px;
+  margin: 10px 0 0;
+}
+
+.empty-products p {
+  color: #777777;
+  font-size: 14px;
+  margin-top: 8px;
+}
+       @keyframes emptyMotion {
+  0% { background-position: 0 0; }
+  6.67% { background-position: -180px 0; }
+  13.33% { background-position: -360px 0; }
+  20% { background-position: -540px 0; }
+  26.67% { background-position: -720px 0; }
+
+  33.33% { background-position: 0 -203px; }
+  40% { background-position: -180px -203px; }
+  46.67% { background-position: -360px -203px; }
+  53.33% { background-position: -540px -203px; }
+  60% { background-position: -720px -203px; }
+
+  66.67% { background-position: 0 -406px; }
+  73.33% { background-position: -180px -406px; }
+  80% { background-position: -360px -406px; }
+  86.67% { background-position: -540px -406px; }
+  93.33% { background-position: -720px -406px; }
+
+  100% { background-position: 0 -609px; }
+}
+  </style>
   </head>
   <body>
+    <main class="empty-products">
+  <div class="empty-animation"></div>
+
+  <h2>We haven't made any products</h2>
+
+  <p>Please wait!</p>
+</main>
 <main>
   <h1>Products</h1>
   <p>Explore the products created by Lemonyi.</p>
